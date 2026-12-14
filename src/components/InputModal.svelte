@@ -17,7 +17,7 @@
 <!-- svelte-ignore a11y-no-noninteractive-element-interactions -->
 {#if visible}
     <!-- svelte-ignore a11y-click-events-have-key-events -->
-    <div role="dialog" aria-labelledby="modal-title" class="modal-overlay fixed inset-0 bg-gray-900 bg-opacity-50 flex items-center justify-center" on:click={onClose}>
+    <div role="dialog" tabindex="-1" aria-labelledby="modal-title" class="modal-overlay fixed inset-0 bg-gray-900 bg-opacity-50 flex items-center justify-center" on:click={onClose}>
         <!-- svelte-ignore a11y-click-events-have-key-events -->
         <!-- svelte-ignore a11y-no-noninteractive-element-interactions -->
         <div role="document" class="modal bg-white p-8 rounded shadow-lg max-w-md w-full relative" on:click|stopPropagation>

@@ -2,16 +2,17 @@
     "compilerOptions": {
         "target": "esnext",
         "module": "esnext",
-        "moduleResolution": "node",
+        "moduleResolution": "bundler",
         "strict": true,
         "esModuleInterop": true,
         "skipLibCheck": true,
         "forceConsistentCasingInFileNames": true,
         "resolveJsonModule": true,
         "isolatedModules": true,
-        "types": ["svelte"]
+        "types": ["$app/types", "vite/client"],
+        "checkJs": false
     },
     "include": ["src/**/*.ts", "src/**/*.svelte"],
     "exclude": ["node_modules"],
-    "extends": "./.svelte-kit/tsconfig.json"
+    "extends": "$app/tsconfig"
 }
